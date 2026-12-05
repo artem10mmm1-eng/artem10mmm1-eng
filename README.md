@@ -1,6 +1,4 @@
-<img width="1672" height="941" alt="GitHub mr_voprosik" src="https://github.com/user-attachments/assets/cf10205f-5a49-4e6f-b80e-8331737d82a8" />
-
-
+<img width="2172" height="724" alt="Неоновый Minecraft-баннер разработчика mr_voprosik" src="https://github.com/user-attachments/assets/0a486ea0-61cc-4e03-ab6f-93888de7b19a" />
 
 # 👋 Hey! I'm mr_voprosik
 

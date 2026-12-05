@@ -1,3 +1,7 @@
+<img width="1672" height="941" alt="GitHub mr_voprosik" src="https://github.com/user-attachments/assets/cf10205f-5a49-4e6f-b80e-8331737d82a8" />
+
+
+
 # 👋 Hey! I'm mr_voprosik
 
 ### 💻 Developer | Python Enthusiast | Project Creator

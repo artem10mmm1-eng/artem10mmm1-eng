@@ -1,16 +1,37 @@
-## Hi there 👋
+# 👋 Hey! I'm mr_voprosik
 
-<!--
-**artem10mmm1-eng/artem10mmm1-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Developer | Python Enthusiast | Project Creator
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy creating useful software, experimenting with new technologies and turning ideas into real projects.
+
+---
+
+### 🚀 My Projects
+
+| Project | Description |
+|---|---|
+| [PC Remote Bot](https://github.com/artem10mmm1-eng/PC-Remote-Bot) | Telegram bot for remote PC management |
+| [PC Remote Bot Installer](https://github.com/artem10mmm1-eng/PC-Remote-Bot-Installer) | Installer for PC Remote Bot |
+
+---
+
+### 🛠️ Technologies
+
+- Python
+- Telegram Bot API
+- Git & GitHub
+- Windows
+
+---
+
+### 🌐 Find me
+
+**GitHub:** [@artem10mmm1-eng](https://github.com/artem10mmm1-eng)
+
+**Nickname:** `mr_voprosik`
+
+---
+
+*Building ideas into reality. One project at a time.* ⚡
